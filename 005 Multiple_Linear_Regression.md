@@ -55,7 +55,7 @@ Before fitting, look at the correlations:
 - `Marketing_Spend_USD` is moderately positive (about **0.53**).
 - The inputs are only weakly related to each other. The largest is between orders and discount (about **−0.49**), and the variance inflation factors (VIF) are all below **1.4**, so multicollinearity is not a concern.
 
-### 4.2 scikit-learn (same style as the notebook)
+### 4.2 scikit-learn
 
 ```python
 import pandas as pd
