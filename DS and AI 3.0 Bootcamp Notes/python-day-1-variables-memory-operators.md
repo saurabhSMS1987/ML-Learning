@@ -430,10 +430,6 @@ print(b1 << 2)           # 40  left shift by 2  (same as 10 * 4)
 
 > **Note:** `~` on a Python int gives `-(n + 1)`, not just the flipped 4 bits, because Python integers are signed.
 
-### Coming later
-
-- **Ternary operator**: `result = "adult" if age >= 18 else "minor"` picks one of two values in one line. Covered with if/else.
-- **Identity operators**: `is` and `is not` check whether two names point to the same object (same `id`), not just equal values. Use `x is None` for None checks; use `==` for comparing values.
 
 ---
 
