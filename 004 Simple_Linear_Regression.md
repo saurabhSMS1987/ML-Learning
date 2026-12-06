@@ -56,7 +56,7 @@ Simple linear regression is useful whenever one factor is believed to drive a nu
 
 The data is `sap_revenue_sample.csv`, with 24 months (2024–2025) for company code 1000. `Sales_Orders` is the independent variable and `Net_Revenue_USD` is the dependent variable.
 
-### 4.1 scikit-learn (same style as the notebook)
+### 4.1 scikit-learn
 
 ```python
 import pandas as pd
