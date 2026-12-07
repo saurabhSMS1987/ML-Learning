@@ -61,6 +61,3 @@ print(sp.diff(sp.sin(x**2), x))   # 2*x*cos(x**2)
 ## One-sentence summary
 
 The chain rule gives the derivative of a composite function by multiplying the derivatives of its steps, and data science relies on it to compute how each model weight affects the cost during training.
-
-## Sources
-- Math is Fun, *Derivative Rules*: https://www.mathsisfun.com/calculus/derivatives-rules.html
